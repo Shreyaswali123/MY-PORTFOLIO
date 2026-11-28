@@ -1,6 +1,7 @@
 import { useRef, useState } from 'react';
 import { Check, Copy, ExternalLink, Link2, X } from 'lucide-react';
 import { personalInfo, type ProjectItem } from '../data/portfolioData';
+import { buildProjectHashPath, getBaseUrl } from '../utils/assetUrl';
 import { ProjectIllustration } from './ProjectIllustrations';
 import { AccessibleModal } from './motion/MotionPrimitives';
 
@@ -21,7 +22,7 @@ export function ProjectCaseStudyModal({
     if (!project) {
       return;
     }
-    const shareUrl = `${window.location.origin}/projects/${project.id}`;
+    const shareUrl = `${window.location.origin}${getBaseUrl()}${buildProjectHashPath(project.id)}`;
     try {
       await navigator.clipboard.writeText(shareUrl);
       setCopiedLink(true);
@@ -117,7 +118,7 @@ export function ProjectCaseStudyModal({
 
             <div className="flex flex-wrap items-center justify-between gap-2 font-mono text-xs">
               <span className="text-[#00D1FF]">{project.technologies.join(' · ')}</span>
-              <span className="text-[#94A3B8]">/projects/{project.id}</span>
+              <span className="text-[#94A3B8]">#/projects/{project.id}</span>
             </div>
 
             <div className="grid grid-cols-1 gap-5 border-t border-[#263544] pt-5 md:grid-cols-2">

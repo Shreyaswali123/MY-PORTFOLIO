@@ -20,6 +20,11 @@ import {
 } from './data/portfolioData';
 import { resolveActiveSection } from './utils/portfolioLogic';
 import { downloadVerifiedResume } from './utils/resumePdf';
+import {
+  buildProjectHashPath,
+  extractProjectSlugFromLocation,
+  getBaseUrl,
+} from './utils/assetUrl';
 import type { LabInstrumentId } from './utils/terminalEngine';
 import { FirmwareBootOverlay } from './components/FirmwareBootOverlay';
 import { Navbar } from './components/Navbar';
@@ -95,22 +100,20 @@ class LabErrorBoundary extends Component<LabErrorBoundaryProps, LabErrorBoundary
 }
 
 /**
- * Supports clean dedicated case study routes (/projects/<id>) AND ?project=<id> query URLs.
+ * Supports static-hosting-safe hash routes (#/projects/<id>), ?project=<id> query URLs,
+ * and legacy /projects/<id> paths so refreshes and deep links work cleanly on GitHub Pages.
  */
 function readInitialProjectId(): string | null {
   if (typeof window === 'undefined') {
     return null;
   }
-  const pathMatch = window.location.pathname.match(/^\/projects\/([a-z0-9-]+)\/?$/i);
-  if (pathMatch) {
-    const slug = pathMatch[1].toLowerCase();
-    if (projects.some((p) => p.id === slug)) {
-      return slug;
-    }
-  }
-  const param = new URLSearchParams(window.location.search).get('project');
-  if (param && projects.some((p) => p.id === param)) {
-    return param;
+  const slug = extractProjectSlugFromLocation(
+    window.location.pathname,
+    window.location.search,
+    window.location.hash
+  );
+  if (slug && projects.some((p) => p.id === slug)) {
+    return slug;
   }
   return null;
 }
@@ -230,13 +233,17 @@ export default function App() {
     }
   }, [viewingMode]);
 
-  // Sync browser Back/Forward across /projects/<id> and ?project=<id>
+  // Sync browser Back/Forward & hash edits across #/projects/<id>, ?project=<id>, and legacy paths
   useEffect(() => {
-    const handlePopState = () => {
+    const syncProjectFromUrl = () => {
       setActiveProjectId(readInitialProjectId());
     };
-    window.addEventListener('popstate', handlePopState);
-    return () => window.removeEventListener('popstate', handlePopState);
+    window.addEventListener('popstate', syncProjectFromUrl);
+    window.addEventListener('hashchange', syncProjectFromUrl);
+    return () => {
+      window.removeEventListener('popstate', syncProjectFromUrl);
+      window.removeEventListener('hashchange', syncProjectFromUrl);
+    };
   }, []);
 
   useEffect(() => {
@@ -264,16 +271,19 @@ export default function App() {
       return;
     }
     setActiveProjectId(projectId);
-    window.history.pushState({ projectId }, '', `/projects/${projectId}`);
+    const base = getBaseUrl();
+    window.history.pushState({ projectId }, '', `${base}${buildProjectHashPath(projectId)}`);
   }, []);
 
   const handleCloseProject = useCallback(() => {
     setActiveProjectId(null);
+    const base = getBaseUrl();
     if (
-      window.location.pathname.startsWith('/projects/') ||
+      window.location.hash.startsWith('#/projects/') ||
+      /(?:^|\/)projects\//i.test(window.location.pathname) ||
       new URLSearchParams(window.location.search).has('project')
     ) {
-      window.history.pushState({}, '', '/');
+      window.history.pushState({}, '', base);
     }
   }, []);
 

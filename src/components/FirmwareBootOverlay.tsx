@@ -18,7 +18,12 @@ export function FirmwareBootOverlay() {
       return false;
     }
     const params = new URLSearchParams(window.location.search);
-    if (params.get('autostart') === '1' || params.has('project')) {
+    if (
+      params.get('autostart') === '1' ||
+      params.has('project') ||
+      window.location.hash.startsWith('#/projects/') ||
+      /(?:^|\/)projects\//i.test(window.location.pathname)
+    ) {
       return false;
     }
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {

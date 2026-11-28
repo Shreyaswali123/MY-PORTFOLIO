@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: /sitemap.xml
+Sitemap: https://shreyaswali123.github.io/MY-PORTFOLIO/sitemap.xml

@@ -8,6 +8,7 @@ import {
   researchPaper,
   skillCategories,
 } from '../data/portfolioData';
+import { resolveAssetUrl } from './assetUrl';
 
 function escapePdfText(text: string): string {
   return text
@@ -230,12 +231,13 @@ export function generateResumePdfBytes(): Uint8Array<ArrayBuffer> {
  * a verified Shreyas_P_Wali_Resume.pdf client-side with zero external dependencies.
  */
 export async function downloadVerifiedResume(): Promise<void> {
+  const staticResumeUrl = resolveAssetUrl('resume.pdf');
   try {
-    const headResponse = await fetch('/resume.pdf', { method: 'HEAD' });
+    const headResponse = await fetch(staticResumeUrl, { method: 'HEAD' });
     const contentType = headResponse.headers.get('content-type') || '';
     if (headResponse.ok && contentType.includes('application/pdf')) {
       const link = document.createElement('a');
-      link.href = '/resume.pdf';
+      link.href = staticResumeUrl;
       link.download = 'Shreyas_P_Wali_Resume.pdf';
       document.body.appendChild(link);
       link.click();

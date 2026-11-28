@@ -121,7 +121,7 @@ export function EdgeAiDemo({ onOpenProject }: EdgeAiDemoProps) {
               <pre className="mt-1.5 overflow-x-auto whitespace-pre">
 {`// Ready for real agrivision_yolov8s.onnx model weights:
 const session = await ort.InferenceSession.create(
-  "/models/agrivision_yolov8s.onnx",
+  \`\${import.meta.env.BASE_URL}models/agrivision_yolov8s.onnx\`,
   { executionProviders: ["wasm"] }
 );
 const outputs = await session.run({ images: inputTensor });`}

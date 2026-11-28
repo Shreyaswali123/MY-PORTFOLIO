@@ -231,7 +231,7 @@ function FlagshipMotoNavShowcase({
 
           <div className="mt-6 flex items-center justify-between border-t border-border-subtle pt-4">
             <span className="font-mono text-xs text-text-secondary">
-              /projects/{project.id}
+              #/projects/{project.id}
             </span>
             <button
               type="button"
@@ -390,7 +390,7 @@ export function ProjectsSection({
             <p className="mt-3 text-[15px] leading-relaxed text-text-secondary">
               Systems engineered across 2-layer PCB layout, register-level microcontroller firmware,
               BLE/GATT wireless protocols, LiDAR–IMU sensor fusion, mmWave radar DSP, and edge vision.
-              Every project opens at a dedicated shareable route (<code className="font-mono text-xs text-accent-primary">/projects/&lt;id&gt;</code>).
+              Every project opens at a dedicated shareable route (<code className="font-mono text-xs text-accent-primary">#/projects/&lt;id&gt;</code>).
             </p>
           </div>
 

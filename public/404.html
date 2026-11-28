@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Redirecting — Shreyas P Wali</title>
+    <script>
+      (function () {
+        var base = '/MY-PORTFOLIO/';
+        var pathname = window.location.pathname || '';
+        var projectMatch = pathname.match(/\/projects\/([a-z0-9-]+)\/?$/i);
+        if (projectMatch && projectMatch[1]) {
+          window.location.replace(
+            base + '#/projects/' + encodeURIComponent(projectMatch[1].toLowerCase())
+          );
+          return;
+        }
+        window.location.replace(base + (window.location.search || '') + (window.location.hash || ''));
+      })();
+    </script>
+  </head>
+  <body>
+    <noscript>
+      <p>
+        Redirecting to
+        <a href="/MY-PORTFOLIO/">Shreyas P Wali — Engineering Lab</a>.
+      </p>
+    </noscript>
+  </body>
+</html>

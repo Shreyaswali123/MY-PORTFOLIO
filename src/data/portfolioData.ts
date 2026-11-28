@@ -1,3 +1,5 @@
+import { resolveAssetUrl } from '../utils/assetUrl';
+
 export type NavSectionId =
   | 'home'
   | 'projects'
@@ -195,7 +197,7 @@ export const personalInfo = {
   phoneHref: 'tel:+918884881995',
   linkedin: 'https://linkedin.com/in/shreyas-p-wali',
   github: 'https://github.com/Shreyaswali123',
-  heroImageSrc: '/assets/aistudio/image_a9262892.png',
+  heroImageSrc: resolveAssetUrl('assets/aistudio/image_a9262892.png'),
   heroImageAlt:
     'Isometric embedded engineering architecture diagram connecting a central microcontroller PCB to a vision sensor, navigation display, wireless RF module, edge compute unit, and robotics actuator',
 } as const;

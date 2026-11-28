@@ -4,8 +4,12 @@ import fs from 'fs';
 import path from 'path';
 import {defineConfig} from 'vite';
 
-export default defineConfig(() => {
+export default defineConfig(({command}) => {
+  const base =
+    process.env.VITE_BASE_PATH ?? (command === 'build' ? '/MY-PORTFOLIO/' : '/');
+
   return {
+    base,
     plugins: [
       react(),
       tailwindcss(),
