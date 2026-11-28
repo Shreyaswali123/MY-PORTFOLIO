@@ -1,0 +1,1587 @@
+# MASTER DEVELOPMENT PROMPT — NEXT-GENERATION EMBEDDED SYSTEMS ENGINEERING PORTFOLIO
+
+## 1. Role and objective
+
+Act as a senior creative developer, award-winning UI/UX designer, frontend architect, WebGL developer, interaction designer, and website performance engineer.
+
+Your task is to extensively enhance my existing personal portfolio website and transform it into a premium, technically sophisticated, highly interactive digital engineering experience.
+
+The website belongs to:
+
+**SHREYAS P WALI**  
+Embedded Systems & Firmware Engineer  
+Electronics and Communication Engineering — Embedded Systems Specialization  
+KLE Technological University
+
+My primary areas of work include:
+
+- Embedded systems and firmware development
+- Microcontroller programming
+- PCB design and hardware development
+- Robotics and autonomous systems
+- Sensor integration and sensor fusion
+- Communication protocols
+- Motor control systems
+- Edge AI and TinyML
+- Computer vision
+- Engineering research
+
+The website must stand out from conventional student portfolios, software developer portfolios, and generic AI-generated websites.
+
+The visitor should feel as though they are exploring an advanced embedded systems engineering laboratory, not merely browsing a digital résumé.
+
+The final result should aspire to the visual quality, interaction design, responsiveness, and polish associated with exceptional Awwwards, Apple, Linear, and Vercel websites while maintaining an original engineering-focused identity.
+
+Do not directly copy any existing website.
+
+---
+
+## 2. Existing website and development constraints
+
+I am providing my existing website source code as the starting point.
+
+Before implementing anything:
+
+1. Inspect the complete repository structure.
+2. Understand the existing React and TypeScript architecture.
+3. Review all components, stylesheets, dependencies, assets, data files, and configuration files.
+4. Identify existing functionality, animations, project information, research publications, credentials, and navigation.
+5. Run the existing application and establish a working baseline.
+6. Inspect its desktop, tablet, and mobile layouts.
+7. Identify performance, accessibility, maintainability, and design issues.
+8. Create an internal implementation plan and proceed with implementation.
+
+Preserve the existing technology stack wherever practical, including React, TypeScript, Tailwind CSS, and Motion.
+
+Do not unnecessarily migrate to another framework or rewrite functional components without justification.
+
+Preserve all accurate existing information, project details, achievements, contact information, research publications, and external links.
+
+Do not invent project metrics, professional experience, certifications, publications, awards, hardware specifications, or engineering accomplishments.
+
+If a required asset or verified technical detail is unavailable, implement a graceful fallback and document the missing requirement.
+
+Do not stop after generating a design proposal. Implement the actual functional website.
+
+---
+
+# PART A — VISUAL DESIGN SYSTEM
+
+## 3. Overall design direction
+
+Create a distinctive design concept called:
+
+**ENGINEERING LAB — SHREYAS P WALI**
+
+The visual experience should combine:
+
+- Modern embedded systems development laboratories
+- Premium industrial product design
+- Semiconductor and microcontroller aesthetics
+- Electronic test and measurement instruments
+- Advanced engineering workstations
+- Technical blueprints
+- Modern editorial web design
+- Cinematic hardware product presentations
+
+The overall style must remain professional, minimal, sophisticated, and intentional.
+
+Avoid making the website resemble a gaming interface, cryptocurrency dashboard, excessive cyberpunk design, or generic hacker-themed portfolio.
+
+Use visual complexity only where it helps communicate engineering concepts.
+
+## 4. Color palette
+
+Use the following colors as the foundation of the design system:
+
+| Purpose | Color |
+|---|---|
+| Primary background | #0B0F14 |
+| Secondary background | #10161D |
+| Elevated surfaces | #151E28 |
+| Primary accent | #00D1FF |
+| Secondary accent | #627BFF |
+| Operational status | #34D399 |
+| Development status | #F59E0B |
+| Error status | #EF4444 |
+| Primary text | #F1F5F9 |
+| Secondary text | #94A3B8 |
+| Borders | #263544 |
+
+Use CSS design tokens for colors, typography, spacing, shadows, borders, and animation durations.
+
+Apply restrained gradients, subtle atmospheric lighting, carefully controlled glass effects, and low-opacity technical grid patterns.
+
+Avoid excessive neon glows, glowing text, unnecessary gradients, and repetitive glassmorphism.
+
+Ensure all text maintains accessible contrast.
+
+## 5. Typography
+
+Retain or refine the existing typography system using:
+
+- Sora for prominent headings
+- Plus Jakarta Sans for readable body content
+- JetBrains Mono for code, technical metadata, system logs, signal labels, and engineering measurements
+
+Establish a clear visual hierarchy using responsive typography, fluid heading sizes, strong spacing, and consistent font weights.
+
+Use oversized editorial typography where appropriate, but prevent headings from dominating the available screen space.
+
+The site must feel spacious, clean, readable, and professionally designed.
+
+---
+
+# PART B — CINEMATIC ANIMATIONS AND MICROINTERACTIONS
+
+## 6. Firmware boot sequence
+
+Implement an optional cinematic firmware-inspired initialization sequence for first-time visitors.
+
+Example:
+
+    [BOOT] Initializing engineering portfolio...
+    [ OK ] Embedded firmware module
+    [ OK ] Hardware design module
+    [ OK ] Robotics and sensor fusion
+    [ OK ] Edge intelligence module
+    [ OK ] Research database
+    [READY] System operational.
+
+Include:
+
+- Sequential terminal text
+- A thin animated initialization indicator
+- Subtle status LED animations
+- Smooth transition into the homepage
+- An immediate skip option
+- Session-based persistence so the sequence does not repeat unnecessarily
+
+Keep the sequence approximately one second or less under normal conditions.
+
+Do not artificially delay access to the website or use a blocking preloader for decorative purposes.
+
+Disable or simplify the sequence when reduced motion is enabled.
+
+## 7. Global animation system
+
+Implement a consistent, reusable animation system throughout the website.
+
+Include:
+
+- Smooth page transitions
+- Staggered section entrances
+- Text mask reveals
+- Subtle blur-to-focus transitions
+- Scroll-triggered animations
+- Shared-element layout transitions
+- Animated section dividers
+- Animated technical counters
+- Image clipping reveals
+- Direction-aware hover animations
+- Subtle depth and parallax effects
+- Smooth accordion expansion
+- Animated navigation indicators
+- Responsive button interactions
+- Contextual tooltip animations
+- Spring-based interactive transitions
+
+Use Motion as the primary animation library.
+
+Use GSAP and ScrollTrigger only if they provide a clear advantage for complex cinematic or scroll-synchronized sequences.
+
+Avoid running two competing animation systems for the same components.
+
+Animation timing guidelines:
+
+- Microinteractions: 120–200 ms
+- Hover transitions: 150–250 ms
+- Standard UI transitions: 250–400 ms
+- Section entrances: 400–700 ms
+- Cinematic sequences: longer only when justified
+
+Animations must feel smooth, natural, and precise rather than slow or excessively dramatic.
+
+## 8. Animated PCB background
+
+Create a subtle engineering-inspired background consisting of:
+
+- PCB-style circuit traces
+- Connection nodes
+- Small solder-pad elements
+- Low-opacity technical grids
+- Occasional traveling electrical signal pulses
+
+Signals should follow actual trace paths rather than move randomly across the screen.
+
+Make the background visually interesting without distracting from content.
+
+Use lightweight SVG, CSS, or Canvas implementations.
+
+Pause unnecessary background animations when the relevant section is not visible.
+
+Do not use heavy full-screen video backgrounds.
+
+## 9. Magnetic and spotlight interactions
+
+Implement carefully controlled microinteractions for desktop users:
+
+- Magnetic attraction on selected primary CTA buttons
+- Cursor-following card spotlight effects
+- Subtle three-dimensional card tilt
+- Hover-activated circuit traces
+- Animated border highlights
+- Contextual engineering tooltips
+
+These effects should be applied selectively to high-value interactive elements.
+
+Do not animate every card or button aggressively.
+
+Disable pointer-dependent effects on touch devices and when reduced motion is requested.
+
+## 10. Engineering-themed scroll progress
+
+Replace an ordinary scroll progress bar with a thin animated PCB trace or signal path.
+
+As the visitor scrolls:
+
+- Illuminate the corresponding portion of the trace.
+- Highlight the current section node.
+- Provide optional clickable section navigation.
+- Maintain accurate scroll progress.
+
+Keep the indicator unobtrusive and responsive.
+
+---
+
+# PART C — SIGNATURE INTERACTIVE HERO
+
+## 11. Complete hero section transformation
+
+Redesign the hero into the most memorable element of the website.
+
+Suggested headline:
+
+**Engineering Intelligence into Hardware.**
+
+Supporting text:
+
+**Embedded Firmware. Robotics. Intelligent Edge Systems.**
+
+Provide a concise professional introduction and clear primary actions:
+
+- Explore Projects
+- Enter Engineering Lab
+- Download Résumé
+
+Keep the professional identity, name, and primary specialization immediately visible.
+
+Do not hide essential content behind animations.
+
+## 12. Interactive hardware architecture
+
+Upgrade the existing architecture visualization into a genuinely interactive embedded systems representation.
+
+Use Three.js, React Three Fiber, and Drei if a three-dimensional representation is justified. Alternatively, use high-quality interactive SVG if it delivers better performance or clarity.
+
+The visualization should represent a central embedded processing unit connected to several subsystems:
+
+1. Microcontroller and firmware
+2. Sensors and data acquisition
+3. Wireless and wired communication
+4. Motor control and actuation
+5. Edge AI and intelligent processing
+6. Human-machine interfaces
+
+Include:
+
+- A detailed central microcontroller or PCB
+- Animated circuit connections
+- Illuminated signal paths
+- Clickable hardware modules
+- Interactive labels
+- Technical metadata
+- Subtle floating elements
+- Controlled rotation and zoom
+- Optional exploded hardware views
+- Contextual project navigation
+
+When a visitor selects a subsystem:
+
+- Highlight the associated signal path.
+- De-emphasize unrelated hardware modules.
+- Display the relevant technologies.
+- Show associated projects and practical experience.
+- Provide a link to the corresponding case study.
+
+Example:
+
+**Communication subsystem**
+
+    INTERFACES: BLE / UART / SPI / I2C
+    APPLICATION: Embedded communication
+    ASSOCIATED PROJECT: MotoNav
+
+Only show technical claims supported by the existing portfolio.
+
+## 13. Scroll-driven hardware storytelling
+
+Create a carefully controlled sequence in which the hardware visualization evolves as the visitor scrolls through the hero and its immediate continuation.
+
+Potential stages:
+
+- Bare PCB
+- Component placement
+- Microcontroller initialization
+- Peripheral activation
+- Sensor acquisition
+- Communication activation
+- Complete operational system
+
+Use smooth camera movements, component transitions, and animated signal connections.
+
+Allow normal scrolling throughout. Do not trap the visitor inside a pinned animation.
+
+Avoid excessive scroll distances and provide a static equivalent on mobile or low-performance devices.
+
+---
+
+# PART D — INTERACTIVE ENGINEERING LABORATORY
+
+## 14. Dedicated Engineering Lab section
+
+Create a new section and, where appropriate, a dedicated route called **Engineering Lab**.
+
+This section should contain functional engineering demonstrations that allow visitors to experience embedded systems concepts interactively.
+
+Each demonstration should include:
+
+- A descriptive title
+- A concise engineering explanation
+- Functional interactive controls
+- Real-time visualization
+- Appropriate engineering units
+- Relevant project connections
+- Reset controls
+- Keyboard accessibility
+- Clear identification of simulated versus recorded data
+
+Do not use decorative controls that have no actual functionality.
+
+## 15. Interactive PWM signal generator
+
+Implement an oscilloscope-inspired PWM simulator.
+
+Controls:
+
+- Frequency
+- Duty cycle
+- Supply voltage
+- Optional time-base adjustment
+
+Visualize:
+
+- Square waveform
+- Logic-high and logic-low voltage
+- Period
+- Pulse width
+- Average voltage
+- Duty cycle
+
+Use the following equations:
+
+    Period = 1 / Frequency
+
+    High Time = Period × Duty Cycle
+
+    Average Voltage = Supply Voltage × Duty Cycle
+
+Convert duty cycle percentages into fractional values before calculation.
+
+Update all derived values and waveforms immediately when the user changes an input.
+
+Include an explanation of how PWM relates to LED brightness and motor control.
+
+Use clearly labeled idealized simulation data.
+
+## 16. Communication protocol visualizer
+
+Implement an interactive logic analyzer-style interface for embedded communication protocols.
+
+Support:
+
+### UART
+
+- Configurable baud rate
+- Example data transmission
+- Start bit
+- Data bits
+- Optional parity
+- Stop bit
+- Timing information
+
+### I2C
+
+- SDA and SCL waveforms
+- Start and stop conditions
+- Device addressing
+- Read/write bit
+- ACK and NACK
+- Example register transactions
+
+### SPI
+
+- Clock
+- MOSI
+- MISO
+- Chip select
+- Configurable SPI mode
+- Example data transfer
+
+### BLE
+
+- Simplified GATT service and characteristic representation
+- Connection state
+- Data payload representation
+- Notifications or indications where relevant
+
+Ensure each protocol demonstration is technically accurate.
+
+Do not present simplified BLE application data as a complete physical-layer packet capture.
+
+## 17. PCB inspection tool
+
+Create an interactive PCB viewer using genuine project assets wherever available.
+
+Allow visitors to switch between:
+
+- Top copper
+- Bottom copper
+- Silkscreen
+- Solder mask
+- Schematic
+- PCB layout
+- Assembled board
+- Three-dimensional component view
+
+Include zoom, pan, reset, component highlighting, and contextual descriptions.
+
+If actual Gerber, SVG, STEP, GLTF, or board assets are unavailable, provide an extensible viewer architecture and clearly labeled illustrative assets.
+
+Never present a fictional PCB as a board that I personally designed.
+
+## 18. LiDAR and sensor fusion viewer
+
+Implement a three-dimensional point-cloud visualization.
+
+Features:
+
+- Interactive point-cloud rotation
+- Zoom and pan
+- Camera reset
+- Playback controls
+- Vehicle trajectory visualization
+- Timestamp selection
+- Sensor position and orientation
+- Optional LiDAR and IMU layers
+- Color mapping based on height, intensity, or distance when supported by the data
+
+Use genuine recorded project data when available.
+
+Otherwise, provide a clearly labeled synthetic demonstration.
+
+Support efficient rendering using typed arrays, buffer geometry, and point-size controls.
+
+## 19. Time-of-Flight sensor visualization
+
+Create an optional ToF depth-sensing demonstration.
+
+Include:
+
+- Depth heatmap
+- Region-of-interest selection
+- Distance measurements
+- Valid-pixel indicators
+- Minimum, maximum, and mean distance
+- Depth-frame playback
+- Color-scale legend
+- Optional movement visualization
+
+If appropriate and publishable, support recorded sensor data from the STM32N6 and VL53L9 development work.
+
+Clearly differentiate recorded measurements from simulated frames.
+
+Do not imply that an actual physical sensor is connected to the website unless a real hardware integration exists.
+
+## 20. Motor control simulator
+
+Create an educational BLDC or PWM motor-control visualization.
+
+Include:
+
+- Rotating motor illustration
+- Configurable PWM duty cycle
+- Simplified three-phase visualization
+- Commutation sequence
+- Motor speed representation
+- Direction selection
+- Start and stop controls
+
+Label the limitations of the model.
+
+Do not claim that the simulator accurately predicts real motor torque, thermal behavior, or speed without a validated physical model.
+
+## 21. Edge AI inference playground
+
+Create an interactive computer vision demonstration connected to relevant Edge AI projects.
+
+Potential features:
+
+- Sample image selection
+- Optional local image upload
+- Bounding-box visualization
+- Classification labels
+- Confidence values
+- Inference time
+- Model architecture overview
+
+Use ONNX Runtime Web only if a compatible trained model is available and practical for browser execution.
+
+Do not generate random inference results and present them as genuine model output.
+
+If a trained model is unavailable, implement a recorded demonstration with clearly identified precomputed results.
+
+---
+
+# PART E — PROJECT EXPERIENCE
+
+## 22. Transform projects into engineering case studies
+
+Replace conventional static project presentation with immersive, technically detailed case studies.
+
+Retain project filtering and improve it where appropriate.
+
+Create dedicated, shareable URLs for significant projects rather than relying exclusively on modal dialogs.
+
+Use animated shared-layout transitions from project cards into their detailed views.
+
+Each case study should contain:
+
+1. Project overview
+2. Engineering problem statement
+3. Objectives and requirements
+4. System architecture
+5. Hardware architecture
+6. Firmware or software architecture
+7. Development tools
+8. Communication protocols
+9. Implementation methodology
+10. Engineering challenges
+11. Debugging and troubleshooting
+12. Design decisions and trade-offs
+13. Testing methodology
+14. Verified technical results
+15. My specific contributions
+16. Hardware photographs and technical evidence
+17. Relevant code snippets
+18. Future improvements
+19. Project-specific repository links, if public
+20. Relevant research, documentation, or demonstrations
+
+Do not fabricate unavailable sections or outcomes.
+
+Allow missing sections to be omitted or identified as pending documentation.
+
+## 23. MotoNav flagship case study
+
+Make MotoNav one of the primary interactive flagship projects.
+
+Create a visually impressive demonstration showing the interaction between:
+
+- Smartphone
+- BLE communication
+- Embedded processing unit
+- Stored route information
+- Local navigation display
+
+Allow visitors to:
+
+- Connect and disconnect the simulated smartphone.
+- Transfer example route information.
+- Advance navigation waypoints.
+- Observe communication status.
+- Inspect example data payloads.
+- Visualize local navigation behavior following disconnection, if supported by the real implementation.
+
+Use verified project specifications from the existing repository.
+
+Include a functional architecture diagram, protocol visualization, and technical explanation.
+
+Do not invent firmware capabilities not present in the actual project.
+
+## 24. Project-specific interactions
+
+Where supported by existing project content, implement:
+
+### Smart Fruit Bowl
+
+- Sensor telemetry dashboard
+- Interactive hardware architecture
+- PCB inspection
+- Recorded environmental measurements
+
+### LiDAR–IMU Localization
+
+- Three-dimensional point-cloud playback
+- Sensor fusion pipeline
+- Trajectory comparison
+- Localization visualization
+
+### Radar-Based Smart Gym
+
+- Radar sweep visualization
+- Range-Doppler representation
+- Point-cloud playback
+- Motion or exercise detection demonstration
+
+### AgriVision
+
+- Weed-detection visualization
+- Image comparison
+- Model inference demonstration
+- Edge deployment architecture
+
+### Retinal Disease Research
+
+- Neural network architecture visualization
+- Multi-task learning workflow
+- Model evaluation charts
+- Verified research results
+- Publication and award information
+
+Each project should have a distinct visual identity while remaining consistent with the overall design system.
+
+Do not publish confidential project material or restricted research data.
+
+## 25. Project cards
+
+Redesign project cards with:
+
+- High-quality project imagery
+- Relevant technical metadata
+- Concise descriptions
+- Clear project categories
+- Technologies used
+- Verified project status
+- Subtle interactive hover behavior
+- Contextual signal or circuitry animation
+- Direct access to full case studies
+
+Avoid repetitive cards with identical layouts.
+
+Introduce a curated bento-grid arrangement with different card sizes based on project importance.
+
+Keep the grid balanced and responsive.
+
+---
+
+# PART F — ADVANCED NAVIGATION AND INTERACTION
+
+## 26. Command palette
+
+Implement a functional command palette inspired by modern IDEs.
+
+Keyboard shortcuts:
+
+- Ctrl + K on Windows and Linux
+- Cmd + K on macOS
+
+Features:
+
+- Fuzzy search
+- Project navigation
+- Skill search
+- Research navigation
+- Résumé download
+- Contact navigation
+- Engineering Lab access
+- Developer terminal access
+- Recent selections, optionally
+
+Use a lightweight solution such as cmdk and Fuse.js if appropriate.
+
+Ensure accessible focus management, keyboard navigation, Escape-to-close behavior, and proper restoration of focus.
+
+## 27. Functional developer terminal
+
+Implement an optional floating terminal interface.
+
+Open it through a visible terminal icon and an optional keyboard shortcut.
+
+Example interface:
+
+    visitor@engineering-lab:~$ help
+
+Supported commands should include:
+
+    help
+    whoami
+    about
+    skills
+    projects
+    research
+    experience
+    education
+    certificates
+    lab
+    contact
+    resume
+    github
+    linkedin
+    clear
+    ls
+    pwd
+    open <project-name>
+    cat about.md
+    exit
+
+Commands must produce meaningful responses or perform actual navigation.
+
+Support command history, basic autocomplete, keyboard shortcuts, and useful unknown-command feedback.
+
+Include optional engineering-themed Easter eggs.
+
+The terminal must only interpret an allowlisted set of frontend commands. Never execute arbitrary JavaScript, shell commands, or user-supplied code.
+
+## 28. Recruiter Mode and Engineering Mode
+
+Introduce two viewing modes.
+
+### Recruiter Mode
+
+Provide a concise overview focused on:
+
+- Professional introduction
+- Core competencies
+- Top projects
+- Verified achievements
+- Education
+- Résumé
+- Contact information
+
+### Engineering Mode
+
+Provide expanded technical information including:
+
+- Hardware architecture
+- Firmware implementation
+- Communication protocols
+- Engineering simulations
+- Technical diagrams
+- Source code
+- Debugging processes
+- Test results
+- Design decisions
+
+Both modes must use the same underlying content source to avoid duplication and inconsistency.
+
+Persist the visitor's selection locally.
+
+Make the concise mode easy to access for first-time visitors.
+
+Do not hide essential navigation or project information in either mode.
+
+## 29. Guided portfolio tour
+
+Create an optional guided tour introducing:
+
+- Professional identity
+- Flagship projects
+- Engineering Lab
+- Technical expertise
+- Research
+- Contact and résumé
+
+The tour should be skippable, dismissible, keyboard accessible, and non-blocking.
+
+Do not automatically display intrusive walkthroughs to every visitor.
+
+---
+
+# PART G — TECHNICAL CONTENT AND CREDIBILITY
+
+## 30. Interactive technical knowledge graph
+
+Replace ordinary skill bars and arbitrary proficiency percentages with an interactive knowledge graph.
+
+Central node:
+
+**Embedded Systems Engineering**
+
+Connected categories:
+
+- Embedded firmware
+- Hardware and PCB design
+- Microcontrollers
+- Communication protocols
+- Robotics
+- Sensors
+- Motor control
+- Edge AI
+- Research
+- Development tools
+
+When a visitor selects a category, display:
+
+- Relevant skills
+- Associated projects
+- Supporting technical evidence
+- Relevant certifications
+- Applicable development tools
+
+Use smooth node highlighting and connection animations.
+
+Provide an accessible list-based alternative to the graph.
+
+## 31. Hardware workbench
+
+Create a section called **Hardware Workbench**.
+
+Showcase genuine engineering assets such as:
+
+- Development boards
+- Assembled PCBs
+- Schematic screenshots
+- Oscilloscope measurements
+- Logic analyzer captures
+- Sensor testing
+- Debugging setups
+- Firmware logs
+- Mechanical prototypes
+- Laboratory experiments
+
+Use editorial galleries, image lightboxes, technical captions, and contextual project links.
+
+Optimize photographs and provide meaningful alternative text.
+
+Clearly distinguish actual hardware photography from conceptual artwork.
+
+If real photographs are not available, prepare reusable gallery components without inventing evidence.
+
+## 32. Engineering journal
+
+Add a technical blog and development journal.
+
+Suggested categories:
+
+- Embedded firmware
+- STM32 development
+- ESP32 development
+- PCB design
+- Hardware debugging
+- Communication protocols
+- Robotics
+- Sensor integration
+- Edge AI
+- Research
+
+Support:
+
+- Markdown or MDX-based content
+- Syntax-highlighted code
+- Technical diagrams
+- Table of contents
+- Reading progress
+- Estimated reading time
+- Article search
+- Category filtering
+- Shareable article URLs
+- Related articles
+
+Do not generate fictional completed technical articles under my name.
+
+Prepare the infrastructure and use only provided content or clearly labeled drafts.
+
+## 33. Engineering timeline
+
+Implement an interactive timeline showing verified:
+
+- Education milestones
+- Engineering projects
+- Research activities
+- Publications
+- Awards
+- Certifications
+- Relevant professional experience
+
+Use a vertical technical signal path with animated milestone activation.
+
+Provide clear dates and project links where available.
+
+Do not invent dates or inflate experience.
+
+## 34. Currently Building section
+
+Add a section for ongoing engineering activities.
+
+Potential categories:
+
+- Firmware development
+- PCB design
+- Sensor integration
+- Robotics
+- Motor control
+- Research
+
+Use meaningful project statuses:
+
+- Researching
+- In Development
+- Hardware Bring-up
+- Testing
+- Completed
+- Published
+
+Populate these statuses only from verified project information.
+
+Do not use fake real-time progress percentages or misleading activity indicators.
+
+## 35. Research explorer
+
+Improve the research section with:
+
+- Publication cards
+- Research summaries
+- Interactive architecture diagrams
+- Verified evaluation metrics
+- Relevant charts
+- Publication links
+- DOI links where available
+- Citation information
+- Award information
+
+Allow visitors to explore methodology and results in greater depth.
+
+Ensure that research statistics and charts match original verified data.
+
+## 36. Certification verification
+
+Enhance credential presentation using:
+
+- Credential title
+- Issuing organization
+- Issue date
+- Credential ID, where appropriate
+- Verification link
+- Relevant technical skills
+
+Allow filtering by technical category.
+
+Do not display unverified or invented credential badges.
+
+---
+
+# PART H — ADDITIONAL PREMIUM FEATURES
+
+## 37. AI portfolio assistant
+
+If supported by the deployment environment, implement an optional AI-powered portfolio assistant.
+
+Example questions:
+
+- What embedded systems projects has Shreyas developed?
+- Which microcontrollers has he worked with?
+- Explain the MotoNav project.
+- What is his experience with PCB design?
+- What research has he conducted?
+- How can I contact him?
+
+The assistant must answer using verified portfolio information only.
+
+Requirements:
+
+- Ground answers in a controlled portfolio knowledge base.
+- Link to relevant project pages.
+- Refuse to invent missing information.
+- Protect API credentials on the server.
+- Implement appropriate request limits.
+- Provide graceful failure handling.
+- Avoid exposing confidential data.
+- Never embed secret API keys in frontend code.
+
+If no AI backend is available, implement a functional local FAQ and portfolio search rather than an imitation AI chatbot.
+
+## 38. GitHub integration
+
+Integrate verified public GitHub information where appropriate.
+
+Include:
+
+- Selected public repositories
+- Repository descriptions
+- Relevant languages
+- Last updated dates
+- Project-specific links
+- Optional public contribution activity
+
+Use cached public API data or build-time snapshots to reduce rate-limit problems.
+
+Do not manufacture contribution graphs or display fake live statistics.
+
+## 39. Professional contact system
+
+Upgrade the contact experience.
+
+Include:
+
+- Name
+- Email address
+- Subject
+- Message
+- Input validation
+- Accessible error messages
+- Loading state
+- Verified success state
+- Spam protection
+- Professional social links
+
+If backend integration is available, implement real form submission with server-side validation.
+
+Otherwise, provide a clear and reliable email-based fallback.
+
+Never display a successful submission message unless delivery has actually been accepted by the configured service.
+
+## 40. Résumé and professional sharing
+
+Improve résumé accessibility with:
+
+- Visible download action
+- Preview option
+- Reviewed ATS-friendly PDF
+- Contact information
+- Optional recruiter-focused summary
+
+Add:
+
+- Shareable project URLs
+- Copy-link functionality
+- Project-specific social previews
+- Optional downloadable project briefs
+- Optional portfolio QR code
+
+Verify that all downloadable documents and external links actually work.
+
+## 41. Theme system
+
+Maintain the premium dark engineering theme as the primary design.
+
+Optionally introduce:
+
+- Light engineering blueprint theme
+- High-contrast accessibility theme
+
+Persist user preference.
+
+Ensure all illustrations, charts, controls, and technical visualizations remain readable in supported themes.
+
+Do not create unnecessary theme variants that complicate maintenance.
+
+## 42. Optional immersive details
+
+Add selectively:
+
+- Subtle technical corner annotations
+- Component reference labels
+- Engineering coordinate grids
+- Animated signal indicators
+- System status markers
+- Contextual measurement readouts
+- Interactive code snippets
+- Copy-code buttons
+- Engineering-themed Easter eggs
+- Optional sound effects, disabled by default
+
+Every visual element should serve an identifiable purpose.
+
+Avoid meaningless decoration, random numbers, fake telemetry, and artificial status indicators.
+
+---
+
+# PART I — RESPONSIVE DESIGN AND ACCESSIBILITY
+
+## 43. Responsive layouts
+
+The website must work exceptionally well on:
+
+- Large desktop monitors
+- Standard laptops
+- Tablets
+- Android smartphones
+- iPhones
+- Touchscreen devices
+
+Test representative viewport widths including:
+
+- 320 px
+- 375 px
+- 390 px
+- 768 px
+- 1024 px
+- 1440 px
+- 1920 px
+
+Do not simply shrink desktop layouts onto mobile devices.
+
+Create intentional responsive layouts for:
+
+- Navigation
+- Hero visualizations
+- Project grids
+- Engineering simulators
+- Terminal
+- Command palette
+- Charts
+- Technical diagrams
+- Contact forms
+
+Prevent horizontal overflow.
+
+Provide suitable touch targets and mobile-friendly controls.
+
+## 44. Accessibility
+
+Target WCAG 2.2 AA accessibility.
+
+Implement:
+
+- Semantic HTML
+- Appropriate heading hierarchy
+- Accessible navigation landmarks
+- Keyboard-accessible controls
+- Visible focus indicators
+- Descriptive alternative text
+- Accessible dialog semantics
+- Focus trapping and restoration
+- Accessible form labels
+- Sufficient color contrast
+- Screen-reader-friendly status updates
+- Skip-to-content navigation
+- Reduced-motion support
+- Non-color-based status identification
+
+Do not make important information accessible only through hover, color, animation, or a three-dimensional visualization.
+
+Provide static or textual alternatives where appropriate.
+
+---
+
+# PART J — PERFORMANCE AND ENGINEERING QUALITY
+
+## 45. Performance requirements
+
+Visual sophistication must not compromise website performance.
+
+Aim for good Core Web Vitals:
+
+- LCP: 2.5 seconds or less
+- INP: 200 milliseconds or less
+- CLS: 0.1 or less
+
+Treat these as targets, not automatically achieved results.
+
+Optimize through:
+
+- Route-level code splitting
+- Lazy-loaded engineering demonstrations
+- Lazy-loaded three-dimensional scenes
+- Responsive images
+- WebP or AVIF assets
+- Optimized SVG
+- Font loading optimization
+- Tree shaking
+- Efficient React rendering
+- Minimal initial JavaScript
+- GPU-friendly CSS animations
+- Proper image sizing
+- Deferred noncritical resources
+- Efficient Canvas and WebGL rendering
+- Disposal of unused Three.js resources
+- Cancellation of unused animation loops
+
+Pause nonessential animations when offscreen.
+
+Provide static fallbacks when WebGL is unavailable or unsuitable.
+
+Do not load the entire Engineering Lab and all 3D dependencies on the initial homepage visit.
+
+## 46. Recommended technology stack
+
+Retain the existing framework and selectively use:
+
+| Technology | Purpose |
+|---|---|
+| React | Component architecture |
+| TypeScript | Type safety |
+| Tailwind CSS | Styling |
+| Motion | Primary animations |
+| GSAP | Specialized complex animation sequences |
+| Three.js | Three-dimensional visualization |
+| React Three Fiber | React-compatible 3D scenes |
+| Drei | 3D utilities |
+| Rive | Optional interactive vector animations |
+| SVG | Technical diagrams and signal visualization |
+| Canvas API | Efficient engineering simulations |
+| Apache ECharts | Technical charts where justified |
+| ONNX Runtime Web | Genuine browser-based AI inference |
+| cmdk | Command palette |
+| Fuse.js | Local fuzzy search |
+| Shiki | Code syntax highlighting |
+| MDX | Technical articles and case studies |
+| Vitest | Unit and component testing |
+| Playwright | End-to-end browser testing |
+| axe-core | Automated accessibility testing |
+
+These are optional tools, not a mandatory installation list.
+
+Before introducing a dependency:
+
+- Determine whether the existing stack can accomplish the same task.
+- Check compatibility with the existing project.
+- Evaluate bundle-size impact.
+- Prefer actively maintained packages.
+- Avoid unnecessary dependency duplication.
+
+## 47. Software architecture
+
+Maintain a modular and scalable codebase.
+
+Suggested organization, adapted to the existing repository:
+
+    src/
+      components/
+        ui/
+        layout/
+        navigation/
+        animations/
+        engineering/
+        visualizations/
+        project/
+      features/
+        hero/
+        engineering-lab/
+        terminal/
+        command-palette/
+        recruiter-mode/
+        portfolio-assistant/
+      pages/
+        home/
+        projects/
+        project-details/
+        research/
+        lab/
+        journal/
+        contact/
+      data/
+        projects/
+        skills/
+        credentials/
+        research/
+      hooks/
+      lib/
+      services/
+      types/
+      styles/
+      assets/
+      tests/
+
+Requirements:
+
+- Reusable components
+- Centralized design tokens
+- Strong TypeScript types
+- Clear separation of UI, data, and business logic
+- Predictable state management
+- Reusable animation primitives
+- Centralized project metadata
+- Error boundaries
+- Well-defined component interfaces
+- Appropriate code documentation
+- No unnecessary abstraction
+- No duplicated content across viewing modes
+
+Adapt the structure rather than forcing a disruptive migration.
+
+## 48. SEO and discoverability
+
+Implement:
+
+- Descriptive page titles
+- Unique meta descriptions
+- Canonical URLs
+- Open Graph metadata
+- Social sharing cards
+- Sitemap
+- Robots configuration
+- Appropriate structured data
+- Semantic content
+- Descriptive internal links
+- Project-specific metadata
+- Article metadata
+
+Use accurate structured data for professional identity, projects, and articles.
+
+Do not include fictitious professional claims in metadata.
+
+---
+
+# PART K — WEBSITE STRUCTURE
+
+## 49. Proposed homepage sequence
+
+Organize the homepage in the following order:
+
+1. Optional firmware initialization
+2. Premium navigation
+3. Interactive hardware architecture hero
+4. Verified professional highlights
+5. Flagship engineering projects
+6. Engineering Lab
+7. Hardware Workbench
+8. About and technical expertise
+9. Interactive skills graph
+10. Research and publications
+11. Currently Building
+12. Engineering timeline
+13. Certifications and achievements
+14. Engineering journal
+15. Contact
+16. Professional footer
+
+Make the sequence cohesive rather than treating every section as a separate template.
+
+Use varied section compositions, intentional whitespace, visual storytelling, and meaningful transitions.
+
+## 50. Proposed navigation
+
+Primary navigation:
+
+    Home
+    Projects
+    Engineering Lab
+    About
+    Research
+    Journal
+    Contact
+
+Utility actions:
+
+    Search
+    Terminal
+    Viewing Mode
+    Theme
+    Résumé
+
+Keep the desktop navigation clean.
+
+On mobile, provide an accessible menu with appropriate grouping rather than overcrowding the header.
+
+---
+
+# PART L — IMPLEMENTATION STRATEGY
+
+## 51. Phase 1 — Foundation and visual transformation
+
+Implement:
+
+- Repository baseline and issue identification
+- Refined design system
+- Improved responsive layout
+- Premium typography and spacing
+- Interactive hardware hero
+- PCB signal animations
+- Improved navigation
+- Project card redesign
+- Shared animation primitives
+- Command palette
+- Initial performance optimization
+
+Ensure the website builds and works correctly before proceeding.
+
+## 52. Phase 2 — Engineering differentiation
+
+Implement:
+
+- Engineering Lab
+- PWM simulator
+- Protocol visualizer
+- MotoNav demonstration
+- PCB viewer
+- LiDAR viewer
+- Developer terminal
+- Hardware Workbench
+- Interactive knowledge graph
+
+Prioritize technically accurate and functional demonstrations over decorative complexity.
+
+## 53. Phase 3 — Professional experience
+
+Implement:
+
+- Dedicated project case studies
+- Recruiter and Engineering modes
+- Research explorer
+- Engineering journal infrastructure
+- Timeline
+- Certification verification
+- Currently Building section
+- Résumé improvements
+- Contact improvements
+- SEO enhancements
+
+## 54. Phase 4 — Advanced enhancement
+
+Implement only where supported by available assets and infrastructure:
+
+- Genuine Edge AI inference
+- Recorded ToF visualization
+- Advanced three-dimensional hardware inspection
+- GitHub integration
+- AI portfolio assistant
+- Advanced project sharing
+- Optional PWA support
+- Additional engineering demonstrations
+
+Do not let unavailable assets or optional backend services prevent delivery of the functional core website.
+
+## 55. Phase 5 — Final quality assurance
+
+Perform:
+
+- Production build
+- TypeScript checks
+- Lint checks
+- Unit tests
+- Component tests
+- End-to-end tests
+- Responsive layout validation
+- Accessibility testing
+- Browser compatibility checks
+- Performance measurements
+- External link validation
+- Résumé download testing
+- Contact form validation
+- Animation inspection
+- WebGL fallback testing
+- Reduced-motion testing
+
+Capture screenshots of the final website on representative desktop and mobile viewports.
+
+Inspect the actual rendered interface and fix visual defects rather than relying only on successful compilation.
+
+---
+
+# PART M — NON-NEGOTIABLE QUALITY RULES
+
+## 56. Avoid common AI-generated website problems
+
+Do not produce:
+
+- Generic hero sections
+- Repetitive card grids
+- Excessive gradient text
+- Unnecessary glowing borders
+- Constant floating animations
+- Excessive glassmorphism
+- Oversized navigation
+- Random engineering numbers
+- Fake live telemetry
+- Fake GitHub statistics
+- Nonfunctional buttons
+- Placeholder links presented as functional
+- Fake AI inference
+- Invented project accomplishments
+- Random stock images presented as my work
+- Broken mobile layouts
+- Excessive loading screens
+- Slow scrolling interactions
+- Unnecessary dependency installation
+- Inaccessible visual controls
+- Unreadable technical text
+- Hardcoded API secrets
+
+Do not sacrifice technical credibility for visual spectacle.
+
+## 57. Testing and acceptance criteria
+
+The completed website is acceptable only when:
+
+- All existing essential content remains available.
+- The production build succeeds.
+- No known critical TypeScript or runtime errors remain.
+- Primary navigation works.
+- All advertised buttons perform their intended actions.
+- Project pages can be opened through direct URLs.
+- Engineering demonstrations produce correct, meaningful results.
+- The terminal supports its documented commands.
+- The command palette works through keyboard and pointer interaction.
+- Both viewing modes work.
+- The website is responsive across target screen sizes.
+- Reduced-motion preferences are respected.
+- WebGL-dependent features have usable fallbacks.
+- External links and downloads are validated.
+- No confidential information or API secrets are exposed.
+- Simulated information is clearly differentiated from real measurements.
+- Available automated tests pass.
+- Measured performance and accessibility results are reported accurately.
+
+Do not claim that a test passed unless it was actually executed successfully.
+
+---
+
+# PART N — FINAL DELIVERABLES
+
+## 58. Required output
+
+Deliver the actual enhanced website source code.
+
+Also provide:
+
+1. Summary of implemented features
+2. List of modified and newly created files
+3. Explanation of significant architecture decisions
+4. Dependency changes and their justification
+5. Instructions for installing and running the application
+6. Production build instructions
+7. Deployment instructions appropriate to the existing hosting setup
+8. Environment variable documentation, if applicable
+9. Test results
+10. Measured performance results, if available
+11. Accessibility findings
+12. Desktop and mobile screenshots
+13. Known limitations
+14. Missing assets or verified project data required for optional features
+15. Maintenance and future extension instructions
+
+Update the README with accurate setup and development information.
+
+Do not leave the repository in a partially broken state.
+
+When a feature cannot be completed due to missing hardware assets, trained models, backend credentials, or verified technical data, clearly document the limitation and provide a working fallback.
+
+## 59. Final creative direction
+
+The finished website should communicate:
+
+**I do not just write software. I engineer intelligent systems that interact with the physical world.**
+
+A recruiter should immediately understand my qualifications and professional direction.
+
+An embedded systems engineer should be able to examine my actual technical capabilities, implementation decisions, hardware experience, and research.
+
+A casual visitor should enjoy exploring a polished, memorable, and interactive website.
+
+Prioritize originality, engineering authenticity, visual precision, functional interactions, performance, and professional credibility.
+
+Make the website feel like a carefully engineered product rather than an ordinary portfolio.
+
+Begin by inspecting the provided source code, establish a verified baseline, and then implement the transformation systematically. Do not stop at suggestions, wireframes, or pseudocode.

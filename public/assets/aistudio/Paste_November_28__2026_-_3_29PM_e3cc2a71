@@ -1,0 +1,1910 @@
+# PHASE 2 — PREMIUM VISUAL TRANSFORMATION AND ADVANCED ENGINEERING EXPERIENCE
+
+## 1. Role and mission
+
+Act as an award-winning creative frontend developer, senior UI/UX designer, WebGL engineer, motion designer, embedded systems engineer, and software architect.
+
+You are continuing development of my existing embedded systems engineering portfolio:
+
+**SHREYAS P WALI — ENGINEERING LAB**
+
+The current website already includes several functional engineering demonstrations, interactive components, project case studies, navigation utilities, and a refined dark engineering design.
+
+However, its visual presentation, animation quality, and immersive experience still need substantial improvement.
+
+Your mission is to transform the current website into a visually exceptional, technically sophisticated, interactive engineering portfolio that stands out from conventional developer portfolios and generic AI-generated websites.
+
+The final experience should aspire to the creative quality of exceptional Awwwards websites, the product presentation quality of Apple, the interface precision of Linear, and the technical sophistication of modern semiconductor and robotics companies.
+
+Create an original design rather than directly copying any of these websites.
+
+---
+
+## 2. Critical instructions before implementation
+
+This is an incremental enhancement of the current website.
+
+**DO NOT regenerate the entire application from scratch.**
+
+Before making changes:
+
+- Inspect the existing source files and component architecture.
+- Understand the currently implemented features.
+- Review the existing animation system and design tokens.
+- Identify reusable components.
+- Preserve all functional features.
+- Preserve all accurate personal information and technical project information.
+- Preserve existing unit tests.
+- Establish a working baseline.
+- Implement improvements systematically.
+
+The current website already includes:
+
+- React and TypeScript architecture
+- Tailwind CSS styling
+- Motion animations
+- Interactive hardware hotspots
+- Firmware boot animation
+- PCB scroll progress indicator
+- Engineering Lab
+- PWM simulator
+- Communication protocol visualizer
+- MotoNav simulator
+- LiDAR point-cloud viewer
+- PCB inspector
+- BLDC commutation visualization
+- Developer terminal
+- Command palette
+- Recruiter and Engineering viewing modes
+- Interactive technical knowledge graph
+- Engineering timeline
+- Currently Building section
+- Project case studies
+- Hardware Workbench infrastructure
+- Portfolio Q&A functionality
+- Résumé preview and download
+- Automated logic tests
+
+Retain and improve these features.
+
+Do not remove existing functionality merely to simplify the redesign.
+
+All newly implemented functionality must integrate correctly with the existing application.
+
+Do not stop after describing your plan. Modify the actual project files and implement the requested improvements.
+
+---
+
+# PART A — SIGNATURE VISUAL EXPERIENCE
+
+## 3. Creative direction
+
+Transform the website into a cinematic digital embedded systems laboratory.
+
+The visual experience should combine:
+
+- Semiconductor engineering
+- Embedded firmware development
+- Advanced robotics
+- Industrial product visualization
+- Precision electronic instrumentation
+- Hardware architecture
+- Technical blueprints
+- Premium editorial design
+- Interactive scientific visualization
+
+The website should communicate that I engineer intelligent physical systems rather than simply develop software.
+
+Maintain the existing dark engineering aesthetic, but introduce greater visual depth, stronger hierarchy, more sophisticated typography, varied layouts, and meaningful animations.
+
+Avoid:
+
+- Generic AI-generated layouts
+- Repetitive rectangular cards
+- Excessive cyan borders
+- Excessive glassmorphism
+- Gaming dashboard aesthetics
+- Cyberpunk styling
+- Random neon effects
+- Unnecessary glowing text
+- Fake system information
+- Meaningless decorative animations
+
+Every section must have a distinct purpose and visual composition.
+
+---
+
+## 4. Refined visual design system
+
+Use the existing color palette as the foundation:
+
+- Primary background: #0B0F14
+- Secondary background: #10161D
+- Elevated surfaces: #151E28
+- Primary accent: #00D1FF
+- Secondary accent: #627BFF
+- Operational status: #34D399
+- Development status: #F59E0B
+- Error status: #EF4444
+- Primary text: #F1F5F9
+- Secondary text: #94A3B8
+- Borders: #263544
+
+Improve the visual system using:
+
+- Atmospheric background gradients
+- Subtle directional lighting
+- Carefully controlled shadows
+- Fine engineering grid patterns
+- Refined surface textures
+- Depth-aware visual layering
+- Restrained metallic accents
+- Contextual status indicators
+- Consistent spacing and typography
+
+Retain Sora, Plus Jakarta Sans, and JetBrains Mono wherever appropriate.
+
+Use monospace typography primarily for:
+
+- Firmware logs
+- Engineering measurements
+- Technical labels
+- Memory addresses
+- Protocol information
+- Source code
+- Hardware specifications
+
+Use expressive editorial typography for section headings and project storytelling.
+
+---
+
+# PART B — CINEMATIC INTERACTIVE HERO
+
+## 5. Replace the existing static hero artwork
+
+The current hero primarily uses a static architecture image with clickable hotspots.
+
+Replace or significantly enhance this implementation with a genuinely interactive hardware visualization.
+
+Prefer Three.js, React Three Fiber, and Drei if they are compatible with the existing project and Google AI Studio preview environment.
+
+If WebGL is impractical, create an advanced layered SVG and CSS visualization that still provides meaningful interaction.
+
+Do not simply replace the current image with another static AI-generated image.
+
+The hero visualization must contain a central conceptual embedded system comprising:
+
+- Main PCB
+- Microcontroller
+- Power management circuitry
+- Memory
+- Sensors
+- Wireless communication module
+- Motor-control interface
+- Edge AI subsystem
+- Display or human-machine interface
+- Peripheral connectors
+- Electronic components
+- PCB circuit traces
+
+The conceptual hardware must be clearly identified as an illustrative system architecture rather than an actual PCB I designed.
+
+Use realistic component proportions, precise geometry, subtle materials, and professional technical lighting.
+
+The result should resemble a premium semiconductor or embedded hardware product presentation.
+
+---
+
+## 6. Interactive 3D hardware controls
+
+Allow visitors to:
+
+- Rotate the hardware assembly.
+- Zoom within reasonable limits.
+- Reset the camera.
+- Select individual subsystems.
+- Inspect components.
+- Highlight signal paths.
+- Switch between assembled and exploded views.
+- Isolate the selected subsystem.
+- Reveal technical information.
+- Navigate to associated projects.
+
+When a subsystem is selected:
+
+1. Highlight the relevant hardware component.
+2. Animate its corresponding electrical connection.
+3. Reduce the visual prominence of unrelated components.
+4. Display a contextual technical information panel.
+5. Show the associated technologies and projects.
+6. Provide a functional link to the relevant case study.
+
+Example:
+
+**COMMUNICATION SUBSYSTEM**
+
+    Interfaces: BLE / UART / SPI / I2C
+    Application: Embedded communication
+    Related Project: MotoNav
+
+Only display information supported by the existing portfolio.
+
+The visualization must remain usable through keyboard-accessible controls and must have an accessible textual alternative.
+
+---
+
+## 7. Exploded hardware assembly animation
+
+Implement a cinematic exploded view with individual hardware layers.
+
+Potential layers:
+
+1. Main PCB substrate
+2. Copper traces
+3. Surface-mounted components
+4. Microcontroller
+5. Memory and peripheral ICs
+6. Sensor modules
+7. Wireless module
+8. Connectors
+9. Optional enclosure
+
+When the visitor activates Exploded View:
+
+- Separate the components along appropriate axes.
+- Maintain logical alignment between components.
+- Reveal technical annotations.
+- Animate connecting guide lines.
+- Display relevant subsystem descriptions.
+
+When Assembly View is selected:
+
+- Return components smoothly to their original positions.
+- Restore normal lighting.
+- Reconnect the animated signal paths.
+
+Use smooth spring-based movement and carefully controlled camera transitions.
+
+Do not use chaotic particle explosions or unrealistic component movement.
+
+---
+
+## 8. Scroll-driven hardware storytelling
+
+Create a signature scroll-driven animation sequence near the top of the website.
+
+As the visitor scrolls, transition through the following conceptual hardware development stages.
+
+### Stage 1 — Foundation
+
+Display the bare PCB.
+
+Reveal:
+
+- PCB outline
+- Copper layers
+- Mounting holes
+- Circuit traces
+- Component footprints
+
+Text:
+
+**Every intelligent system begins with hardware.**
+
+### Stage 2 — Assembly
+
+Animate the microcontroller, passive components, connectors, and peripheral modules into their respective positions.
+
+Text:
+
+**Precision at the component level.**
+
+### Stage 3 — Firmware initialization
+
+Activate the central microcontroller.
+
+Reveal a short, illustrative initialization sequence:
+
+    [BOOT] MCU initialization
+    [ OK ] Clock configuration
+    [ OK ] Peripheral initialization
+    [ OK ] Communication interfaces
+    [READY] System operational
+
+Text:
+
+**Firmware brings hardware to life.**
+
+### Stage 4 — Communication
+
+Animate electrical and data signals traveling between connected subsystems.
+
+Show relevant interfaces:
+
+- I2C
+- SPI
+- UART
+- BLE
+- PWM
+
+Text:
+
+**Intelligent communication between subsystems.**
+
+### Stage 5 — Integrated system
+
+Reveal the complete hardware architecture connected to sensing, robotics, actuation, and edge intelligence.
+
+Text:
+
+**Engineering intelligence into hardware.**
+
+Ensure the animation progresses smoothly in both scroll directions.
+
+Do not hijack the browser's scrolling behavior.
+
+Keep the sequence reasonably short. Provide a simplified experience for mobile devices and reduced-motion users.
+
+---
+
+## 9. Animated PCB electrical signals
+
+Replace ordinary decorative connecting lines with animated electrical signal paths.
+
+Use:
+
+- SVG paths
+- Animated stroke offsets
+- Controlled light pulses
+- Traveling signal particles
+- Directional data indicators
+
+Signals must travel along predefined circuit paths.
+
+Differentiate signal categories using restrained visual encoding:
+
+- Cyan: data communication
+- Blue: digital processing
+- Green: operational status
+- Amber: development or diagnostic events
+- Red: fault conditions
+
+Avoid excessive simultaneous animations.
+
+Pause the animations when the visualization is outside the viewport.
+
+---
+
+# PART C — PREMIUM MOTION DESIGN
+
+## 10. Global motion architecture
+
+Create reusable motion primitives throughout the website.
+
+Implement:
+
+- Text masking reveals
+- Character or word staggering where appropriate
+- Image clipping reveals
+- Smooth section entrances
+- Shared-element transitions
+- Animated layout changes
+- Directional hover effects
+- Subtle depth transitions
+- Contextual tooltip animations
+- Animated section dividers
+- Spring-based button interactions
+- Image zoom transitions
+- Smooth modal transitions
+- Animated technical measurements
+- Navigation indicator transitions
+
+Use the existing Motion library as the primary animation system.
+
+Introduce GSAP and ScrollTrigger only if they are required for advanced scroll choreography.
+
+Avoid adding unnecessary animation dependencies.
+
+Create a consistent motion language with reusable duration and easing configurations.
+
+Animations must feel deliberate, responsive, and smooth.
+
+---
+
+## 11. Advanced cursor interactions
+
+For appropriate desktop interactions, implement:
+
+### Magnetic buttons
+
+Selected primary buttons should subtly move toward the cursor.
+
+The movement must remain controlled and must not interfere with clicking.
+
+### Cursor spotlight
+
+Project cards should receive a subtle directional lighting effect based on cursor position.
+
+### Perspective tilt
+
+Selected project artwork or hardware cards may respond to cursor movement using restrained 3D perspective transformations.
+
+### Interactive crosshair
+
+When inspecting hardware diagrams, optionally display a contextual engineering crosshair.
+
+Do not replace the default cursor across the entire website.
+
+### Dynamic circuit highlighting
+
+Hovering over hardware-related elements should activate the associated signal paths.
+
+Disable pointer-dependent effects on touch devices and when reduced motion is enabled.
+
+---
+
+## 12. Premium page transitions
+
+Create smooth transitions when navigating between:
+
+- Homepage
+- Project case studies
+- Engineering Lab
+- Research
+- Engineering Journal
+
+Use shared-element animations where appropriate.
+
+For example:
+
+1. A project card is selected.
+2. Its image expands into the project hero.
+3. The title transitions into the detailed heading.
+4. Supporting metadata appears.
+5. The case study content enters progressively.
+
+Browser back and forward navigation must remain functional.
+
+Avoid unnecessary loading animations or artificial navigation delays.
+
+---
+
+## 13. Improve the firmware boot animation
+
+Retain the existing boot sequence but refine its presentation.
+
+Add:
+
+- Sequential terminal text
+- Small status indicators
+- Subtle scan-line effects
+- Animated initialization progress
+- Smooth transition into the hero visualization
+
+Keep it under approximately one second where practical.
+
+Display it only when appropriate during the visitor's session.
+
+Do not block the website while waiting for decorative animations.
+
+Respect reduced-motion preferences.
+
+---
+
+## 14. Improve the PCB scroll progress indicator
+
+Enhance the existing scroll progress indicator with section-aware functionality.
+
+Each major website section should correspond to a circuit node.
+
+As the visitor scrolls:
+
+- Illuminate the appropriate portion of the trace.
+- Activate the current section node.
+- Provide contextual section labels.
+- Animate signal progression.
+- Allow direct navigation through accessible controls.
+
+The progress indicator must not occupy excessive screen space.
+
+---
+
+# PART D — DISTINCTIVE PROJECT PRESENTATION
+
+## 15. Eliminate repetitive project layouts
+
+Replace the current repetitive project grid with a curated combination of editorial layouts.
+
+Use:
+
+- Asymmetric bento grids
+- Large flagship project features
+- Full-width cinematic project sections
+- Technical blueprint compositions
+- Alternating image and text arrangements
+- Hardware macro photography
+- Split-screen architecture demonstrations
+- Contextual technical dashboards
+
+Not every project needs the same card size or visual treatment.
+
+Make the relative importance of projects immediately understandable.
+
+Prioritize actual engineering work rather than decorative design.
+
+---
+
+## 16. MotoNav flagship project
+
+Create a cinematic product-presentation section for MotoNav.
+
+Include:
+
+- Interactive smartphone visualization
+- Embedded controller visualization
+- Navigation display
+- Animated BLE communication path
+- Route transfer demonstration
+- Connection and disconnection controls
+- Local navigation state
+- Technical protocol information
+- Actual verified project metrics
+
+Preserve the existing MotoNav simulator.
+
+Improve its visual appearance and integrate it directly into the project storytelling experience.
+
+Allow the visitor to understand how the navigation architecture functions before opening the full case study.
+
+---
+
+## 17. Dedicated project case-study routes
+
+Upgrade the current project modal system into dedicated project pages wherever practical.
+
+Example routes:
+
+    /projects/motonav
+    /projects/smart-fruit-bowl
+    /projects/lidar-imu-localization
+    /projects/radar-smart-gym
+    /projects/agrivision
+
+Retain quick project previews if they remain useful.
+
+Each project page should support:
+
+- Direct URL access
+- Browser back and forward navigation
+- Shareable links
+- Project-specific metadata
+- Related projects
+- Technical architecture
+- Hardware and firmware details
+- Testing methodology
+- Verified results
+- Design trade-offs
+- Debugging process
+- Actual project evidence
+- External repository links where available
+
+Configure routing and deployment fallbacks appropriately so refreshing a project URL does not result in a 404 error.
+
+Do not invent any missing technical information.
+
+---
+
+# PART E — ADVANCED ENGINEERING LABORATORY
+
+## 18. Upgrade the Engineering Lab interface
+
+Retain all existing functional demonstrations.
+
+Redesign the laboratory to resemble a premium suite of electronic engineering instruments.
+
+Create a logical instrument navigation system with categories:
+
+### Signals and communication
+
+- PWM generator
+- UART analyzer
+- I2C analyzer
+- SPI analyzer
+- BLE communication simulator
+
+### Hardware and control
+
+- PCB inspector
+- BLDC commutation visualizer
+- PID control simulator
+- Microcontroller memory explorer
+
+### Firmware and reliability
+
+- RTOS scheduler
+- Finite state machine simulator
+- Fault-injection laboratory
+- Virtual firmware debugger
+
+### Sensing and intelligence
+
+- LiDAR point-cloud viewer
+- ToF depth visualization
+- Sensor fusion visualization
+- Edge AI demonstration
+
+Each instrument should support:
+
+- Functional controls
+- Reset functionality
+- Real-time visualization
+- Technical explanations
+- Engineering units
+- Accessible inputs
+- Clear simulation labels
+- Appropriate error handling
+- Instrument-specific navigation
+
+Load individual instruments only when needed.
+
+Do not import every heavy visualization into the initial application bundle.
+
+---
+
+## 19. Correct the existing SPI visualization
+
+The existing SPI configuration logic supports CPOL and CPHA, but the visual representation must accurately reflect the corresponding data timing.
+
+Implement all four SPI modes correctly.
+
+| SPI Mode | CPOL | CPHA | Sampling edge |
+|---|---|---|---|
+| Mode 0 | 0 | 0 | Rising |
+| Mode 1 | 0 | 1 | Falling |
+| Mode 2 | 1 | 0 | Falling |
+| Mode 3 | 1 | 1 | Rising |
+
+The visualization should accurately display:
+
+- SCLK idle level
+- Leading clock edge
+- Trailing clock edge
+- MOSI waveform
+- MISO waveform
+- Chip-select waveform
+- Sampling edge markers
+- Data-transition edge markers
+- First-bit timing
+- Last-bit timing
+- Configurable payload
+- Configurable clock frequency
+
+Changing CPHA must affect the actual waveform timing, not just descriptive text.
+
+Changing CPOL must correctly invert the idle clock level and leading/trailing edge relationships.
+
+For CPHA = 0, the first data bit should be valid before the first sampling edge.
+
+For CPHA = 1, show the first data transition on the leading edge and sampling on the trailing edge.
+
+Add automated tests covering the waveform generation logic for all four modes.
+
+---
+
+## 20. Create an RTOS scheduling visualizer
+
+Implement a functional educational RTOS scheduling simulator.
+
+Allow users to configure:
+
+- Number of tasks
+- Task priorities
+- Execution times
+- Arrival times
+- Periodic tasks
+- Scheduling tick
+- Scheduling policy
+
+Visualize:
+
+- Running tasks
+- Ready tasks
+- Blocked tasks
+- Idle time
+- Context switches
+- Preemption
+- CPU utilization
+- Task execution timeline
+
+Include demonstrations of:
+
+- Priority-based scheduling
+- Round-robin scheduling
+- Mutexes
+- Semaphores
+- Priority inversion
+- Priority inheritance
+
+Provide a Gantt-style execution timeline and an event log.
+
+Clearly identify the simulator's assumptions.
+
+Do not claim to reproduce every detail of a particular RTOS kernel unless verified.
+
+Separate scheduling logic from presentation components and add unit tests.
+
+---
+
+## 21. Create a microcontroller memory explorer
+
+Build an interactive conceptual microcontroller memory-map visualization.
+
+Display:
+
+- Flash memory
+- SRAM
+- Stack
+- Heap
+- Peripheral registers
+- Memory-mapped I/O
+- Interrupt vector table
+
+Allow the visitor to:
+
+- Inspect memory regions.
+- View example addresses.
+- Allocate illustrative stack or heap memory.
+- Observe memory usage changes.
+- Trigger a simulated stack overflow.
+- Understand memory protection concepts.
+- Inspect example register values.
+
+Label the memory map as illustrative unless it is explicitly based on a verified microcontroller datasheet.
+
+If device-specific memory maps are added, use accurate documentation and cite the source.
+
+---
+
+## 22. Implement a finite state machine simulator
+
+Create an interactive embedded system state machine.
+
+Use an example architecture with states such as:
+
+    INITIALIZATION
+    IDLE
+    RUNNING
+    PAUSED
+    FAULT
+    RECOVERY
+    SHUTDOWN
+
+Allow visitors to trigger events:
+
+- Start
+- Stop
+- Pause
+- Resume
+- Sensor error
+- Communication timeout
+- Emergency stop
+- Fault reset
+
+Animate state transitions using highlighted nodes and connecting arrows.
+
+Display:
+
+- Current state
+- Previous state
+- Triggered event
+- Transition condition
+- Illustrative firmware action
+- Event history
+
+Reject invalid state transitions.
+
+Provide a reset option.
+
+Implement the state machine as pure, independently testable logic.
+
+---
+
+## 23. Implement a PID controller simulator
+
+Create an interactive feedback-control demonstration.
+
+Provide controls for:
+
+- Proportional gain, Kp
+- Integral gain, Ki
+- Derivative gain, Kd
+- Target setpoint
+- Model disturbance
+- Simulation duration
+
+Display:
+
+- Target response
+- Simulated system response
+- Control error
+- Controller output
+- Overshoot
+- Settling behavior
+- Steady-state error
+
+Use a documented mathematical plant model and numerical integration method.
+
+Include appropriate parameter validation.
+
+Do not represent the simulation as the behavior of an actual physical motor unless validated data is available.
+
+Provide example configurations demonstrating:
+
+- Underdamped response
+- Overdamped response
+- Oscillatory response
+- Improved tuning
+
+Add tests for the underlying simulation logic.
+
+---
+
+# PART F — SIGNATURE FAULT-INJECTION LABORATORY
+
+## 24. Create an interactive embedded system fault injector
+
+This should become one of the most distinctive Engineering Lab features.
+
+Create a conceptual embedded system consisting of:
+
+- MCU core
+- I2C sensor
+- SPI peripheral
+- BLE communication module
+- Power supply
+- Watchdog
+- Actuator
+- System diagnostics
+
+Display an interactive system architecture with animated signal paths and subsystem status indicators.
+
+Allow users to inject faults into the simulated system.
+
+### Supported faults
+
+#### I2C sensor failure
+
+Demonstrate:
+
+- NACK
+- Retry attempt
+- Retry limit
+- Sensor timeout
+- Degraded operation
+
+#### SPI communication failure
+
+Demonstrate:
+
+- Invalid received data
+- Timeout
+- Error detection
+- Transaction retry
+
+#### BLE disconnection
+
+Demonstrate:
+
+- Communication loss
+- Link state update
+- Local fallback behavior
+- Reconnection attempt
+
+#### Corrupted data packet
+
+Demonstrate:
+
+- CRC mismatch
+- Packet rejection
+- Retransmission request
+
+#### Firmware deadlock
+
+Demonstrate:
+
+- Task becomes unresponsive
+- Watchdog timeout
+- Simulated reset
+- System reinitialization
+
+#### Brownout
+
+Demonstrate:
+
+- Supply voltage falls below a configured threshold
+- Brownout condition detected
+- Reset or safe-state behavior, according to the documented simulation model
+
+#### Sensor data out of range
+
+Demonstrate:
+
+- Input validation
+- Rejection of invalid samples
+- Fault reporting
+- Defined fallback behavior
+
+#### Actuator fault
+
+Demonstrate:
+
+- Fault detection
+- Actuation disabled
+- Safe-state transition
+- Diagnostic event
+
+---
+
+## 25. Fault injection visualization
+
+When a fault is injected:
+
+- Highlight the affected subsystem.
+- Interrupt the relevant animated signal path.
+- Update the system state.
+- Generate chronological diagnostic events.
+- Animate the simulated recovery process.
+- Display the resulting operating condition.
+
+Use system statuses:
+
+- OPERATIONAL
+- DEGRADED
+- RECOVERY
+- FAULT
+- SAFE STATE
+
+Use both text and visual indicators so that information is not communicated through color alone.
+
+Example event log:
+
+    [INFO] System operating normally
+    [WARN] I2C transaction returned NACK
+    [INFO] Retrying transaction
+    [WARN] Retry limit reached
+    [ERROR] Sensor unavailable
+    [STATE] DEGRADED operation
+
+These logs must be explicitly identified as simulated firmware behavior.
+
+Provide:
+
+- Fault selection
+- Inject Fault button
+- Pause and resume
+- Reset system
+- Clear event log
+- Recovery timeline
+- Technical explanation
+
+Implement a deterministic simulation state machine and add automated tests for fault transitions and recovery behavior.
+
+---
+
+# PART G — SENSOR AND EDGE INTELLIGENCE
+
+## 26. Time-of-Flight depth visualization
+
+Implement a dedicated ToF sensor dashboard.
+
+Use my STM32N6 and VL53L9 work only where actual project data and permission to publish are available.
+
+The dashboard should support:
+
+- Depth heatmaps
+- Color-scale legend
+- Center-pixel distance
+- Region-of-interest selection
+- ROI mean distance
+- Minimum distance
+- Maximum distance
+- Valid-pixel count
+- Invalid-pixel indicators
+- Frame number
+- Playback controls
+- Frame stepping
+- Simulated movement detection
+
+If recorded depth frames are available, allow playback of those frames.
+
+Otherwise, implement a clearly labeled synthetic depth simulation.
+
+Provide a reusable JSON or binary data-loading interface so genuine recordings can be added later without redesigning the dashboard.
+
+Do not claim a live connection to physical hardware unless such a connection actually exists.
+
+---
+
+## 27. Improve the LiDAR point-cloud viewer
+
+Retain the existing 3D LiDAR viewer and improve its presentation.
+
+Add where appropriate:
+
+- Camera reset
+- Point-size adjustment
+- Color mapping controls
+- Grid visibility
+- Coordinate axes
+- Trajectory visibility
+- Frame playback speed
+- Pause and resume
+- Sensor orientation
+- Fullscreen inspection
+- Information panel
+
+Use efficient rendering with typed arrays and buffer geometry.
+
+Pause rendering and playback when the viewer is offscreen.
+
+Dispose of unused WebGL resources when the component unmounts.
+
+Maintain explicit labeling of synthetic and recorded datasets.
+
+---
+
+## 28. Improve the PCB inspector
+
+Replace purely illustrative content with genuine project assets wherever available.
+
+Support:
+
+- Schematic inspection
+- Top copper
+- Bottom copper
+- Silkscreen
+- Solder mask
+- Component placement
+- Assembled PCB
+- 3D assembly
+
+Add:
+
+- Zoom
+- Pan
+- Reset
+- Component highlighting
+- Layer visibility
+- Component reference designators
+- Contextual descriptions
+
+If actual board assets are unavailable, retain a clearly labeled illustrative example.
+
+Do not represent fictional schematics or PCBs as my genuine engineering work.
+
+Prepare an extensible asset structure for future Altium, Gerber, SVG, STEP, GLTF, and image files.
+
+---
+
+## 29. Edge AI demonstration
+
+Create an optional Edge AI project demonstration connected to existing computer vision work.
+
+Support real browser inference only if compatible trained model files are available.
+
+Potential functionality:
+
+- Image selection
+- Local image upload
+- Inference execution
+- Bounding boxes
+- Classification labels
+- Confidence values
+- Inference latency
+
+If compatible trained models are unavailable, provide a clearly labeled recorded inference demonstration or a properly documented placeholder for future integration.
+
+Never generate random detections and present them as genuine AI inference.
+
+---
+
+# PART H — MOBILE EXPERIENCE
+
+## 30. Completely redesign the mobile hero
+
+The existing mobile hero occupies too much vertical space before displaying the primary hardware artwork.
+
+Create a compact, premium mobile layout.
+
+Recommended order:
+
+1. Compact navigation
+2. Professional identity
+3. Main headline
+4. Interactive or simplified hardware visualization
+5. Concise supporting text
+6. Primary CTA
+7. Secondary actions
+8. Verified professional highlights
+
+The main hardware visualization should be visible within or close to the initial viewport on common mobile screen sizes.
+
+Avoid stacking several large buttons before the hardware visualization.
+
+Use one dominant primary CTA:
+
+**Explore Projects**
+
+Place Engineering Lab and Résumé actions in a secondary action row or utility menu.
+
+Do not hide essential contact or navigation options.
+
+---
+
+## 31. Mobile navigation and utility controls
+
+Consolidate:
+
+- Command palette
+- Developer terminal
+- Viewing mode
+- Theme selection
+- Résumé
+- Search
+
+Into an accessible and compact mobile utility interface.
+
+Ensure:
+
+- Appropriate touch targets
+- Clear open and close controls
+- Keyboard accessibility
+- Focus management
+- No horizontal overflow
+- No overlap with device safe areas
+
+Do not simply scale desktop components down.
+
+Create intentional mobile-specific layouts for complex engineering demonstrations.
+
+---
+
+## 32. Adaptive visual quality
+
+Implement responsive rendering quality based on device capabilities and user preferences.
+
+For high-performance desktops:
+
+- Full 3D rendering
+- Cinematic transitions
+- Advanced lighting
+- Interactive shadows where justified
+- Scroll-driven hardware assembly
+
+For standard laptops and tablets:
+
+- Reduced rendering complexity
+- Simplified lighting
+- Optimized geometry
+- Controlled animation frequency
+
+For low-performance devices:
+
+- Static or lightweight SVG hardware visualization
+- Reduced background motion
+- Simplified project transitions
+- Accessible non-WebGL alternatives
+
+Do not rely on unreliable device detection alone.
+
+Use actual feature support, viewport characteristics, reduced-motion preferences, and reasonable performance safeguards.
+
+---
+
+# PART I — PROFESSIONAL FEATURES
+
+## 33. Improve Recruiter and Engineering modes
+
+Preserve the existing two viewing modes.
+
+Recruiter Mode should emphasize:
+
+- Concise professional overview
+- Top engineering projects
+- Verified achievements
+- Core competencies
+- Résumé
+- Contact information
+
+Engineering Mode should emphasize:
+
+- Technical architecture
+- Firmware design
+- Hardware implementation
+- Communication protocols
+- Debugging methodology
+- Engineering demonstrations
+- Test results
+- Design trade-offs
+
+Improve transitions when changing modes.
+
+Avoid duplicating content or maintaining inconsistent copies of project information.
+
+Persist the selected preference.
+
+---
+
+## 34. Improve the developer terminal
+
+Retain the existing terminal.
+
+Enhance:
+
+- Command history
+- Autocomplete
+- Keyboard navigation
+- Tab completion
+- Clear command feedback
+- Project navigation
+- Instrument-specific navigation
+- Technical documentation commands
+
+Potential commands:
+
+    help
+    whoami
+    projects
+    skills
+    research
+    lab
+    lab pwm
+    lab spi
+    lab rtos
+    lab fault
+    lab tof
+    open motonav
+    resume
+    github
+    linkedin
+    clear
+    exit
+
+All supported commands must perform meaningful actions.
+
+Maintain an allowlisted frontend command interpreter.
+
+Never execute arbitrary code, shell commands, or JavaScript supplied by the visitor.
+
+---
+
+## 35. Improve the command palette
+
+Retain the existing command palette and extend its capabilities.
+
+Search across:
+
+- Projects
+- Skills
+- Research
+- Engineering Lab instruments
+- Journal articles
+- Credentials
+- Navigation destinations
+- Utility actions
+
+Searching for SPI should directly open or select the SPI instrument rather than merely navigate to the Engineering Lab section.
+
+Support:
+
+- Fuzzy search
+- Keyboard navigation
+- Escape-to-close
+- Focus restoration
+- Clear result categories
+- Contextual descriptions
+
+---
+
+## 36. Hardware Workbench
+
+Improve the Hardware Workbench with an editorial gallery layout.
+
+Support genuine:
+
+- Development board photographs
+- PCB photographs
+- Altium screenshots
+- Oscilloscope captures
+- Logic analyzer recordings
+- STM32 development setups
+- ESP32 prototypes
+- Sensor experiments
+- Firmware logs
+- Hardware debugging sessions
+
+Allow image inspection through an accessible lightbox.
+
+Include meaningful captions and associated project links.
+
+Do not invent photographs of my actual work.
+
+Use clearly identified placeholders when genuine assets are unavailable.
+
+---
+
+## 37. Complete Engineering Journal infrastructure
+
+Enhance the existing journal infrastructure.
+
+Support:
+
+- Markdown or MDX
+- Article pages
+- Technical categories
+- Search
+- Syntax highlighting
+- Copy-code functionality
+- Reading progress
+- Table of contents
+- Responsive technical diagrams
+- Related articles
+- Shareable URLs
+
+Do not publish fictional completed articles in my name.
+
+Prepare the infrastructure for genuine articles and clearly identified drafts.
+
+---
+
+## 38. Optional blueprint theme
+
+Introduce an optional light engineering blueprint theme.
+
+Design inspiration:
+
+- Engineering drawings
+- Technical manuals
+- PCB schematics
+- Precision drafting
+- Semiconductor documentation
+
+Use:
+
+- Light neutral backgrounds
+- Dark blueprint lines
+- Restrained blue accents
+- High-contrast text
+- Clean technical illustrations
+
+Retain dark mode as the primary visual identity.
+
+Ensure all engineering charts, technical diagrams, and interactive controls remain readable in either theme.
+
+Persist theme preference.
+
+---
+
+## 39. Guided Engineering Lab tour
+
+Implement an optional guided experience for first-time visitors.
+
+Potential tour stops:
+
+1. Interactive hardware hero
+2. Flagship projects
+3. Engineering Lab
+4. Fault-injection laboratory
+5. Technical knowledge graph
+6. Research
+7. Résumé and contact
+
+The tour must be optional, skippable, and dismissible.
+
+Do not automatically interrupt visitors with a blocking tour.
+
+---
+
+# PART J — ACCESSIBILITY AND TECHNICAL CORRECTIONS
+
+## 40. Correct modal accessibility
+
+Review every dialog and modal.
+
+Implement:
+
+- Correct dialog semantics
+- Accessible titles
+- Focus trapping
+- Initial focus placement
+- Escape-to-close
+- Focus restoration
+- Background interaction prevention
+- Appropriate scroll locking
+
+Reuse a consistent accessible dialog implementation.
+
+Test with keyboard-only navigation.
+
+---
+
+## 41. Correct engineering tab accessibility
+
+Review the Engineering Lab tab controls.
+
+Implement:
+
+- Proper tablist semantics
+- Tab roles
+- Selected state
+- Associated tab panels
+- Arrow-key navigation
+- Home and End navigation where appropriate
+- Visible keyboard focus
+- Correct focus order
+
+Do not rely on clickable div elements for essential interactions.
+
+---
+
+## 42. Improve contact functionality
+
+Retain the existing email-based contact fallback.
+
+If backend services are available, implement a genuine contact submission mechanism with:
+
+- Server-side validation
+- Input sanitization
+- Rate limiting
+- Spam protection
+- Clear error handling
+- Verified success states
+
+If a backend is unavailable, maintain an honest email-based workflow.
+
+Do not display a fake successful submission message.
+
+Never place secret credentials in the frontend.
+
+---
+
+# PART K — PERFORMANCE OPTIMIZATION
+
+## 43. Optimize visual assets
+
+The existing hero artwork is approximately 1.44 MB.
+
+Optimize or replace it using:
+
+- WebP
+- AVIF
+- Optimized SVG
+- Appropriate responsive sizes
+- Efficient 3D assets where necessary
+
+Preserve visual quality while minimizing initial page weight.
+
+Optimize all newly introduced assets.
+
+Do not load full-resolution desktop imagery on small mobile devices unnecessarily.
+
+---
+
+## 44. Code splitting and lazy loading
+
+Implement appropriate lazy loading for:
+
+- Three-dimensional hero
+- Engineering Lab instruments
+- LiDAR viewer
+- ToF visualization
+- PID simulator
+- RTOS simulator
+- Fault injector
+- PCB viewer
+- Project case studies
+- Optional AI features
+
+Each heavy engineering instrument should be loaded when selected rather than bundled unnecessarily with every other instrument.
+
+Provide meaningful loading states.
+
+Ensure the main homepage and professional information remain quickly accessible.
+
+---
+
+## 45. Animation and WebGL optimization
+
+Implement:
+
+- GPU-friendly transforms
+- Efficient render loops
+- Visibility-based animation suspension
+- Document visibility handling
+- Resource cleanup
+- Controlled device pixel ratio
+- Efficient geometry
+- Minimal texture sizes
+- Reduced unnecessary React renders
+- Efficient event handling
+
+Pause offscreen animations.
+
+Avoid continuous rendering when a scene is static and demand-based rendering is sufficient.
+
+Provide usable WebGL fallbacks.
+
+Do not let visual improvements create overheating, excessive battery consumption, or noticeable scrolling lag.
+
+---
+
+## 46. Performance targets
+
+Aim for:
+
+- LCP ≤ 2.5 seconds
+- INP ≤ 200 milliseconds
+- CLS ≤ 0.1
+
+These are performance targets, not guaranteed outcomes.
+
+Measure actual performance wherever the development environment allows.
+
+Do not claim Lighthouse scores or Core Web Vitals results that have not been measured.
+
+---
+
+## 47. Dependency management
+
+Review all existing dependencies.
+
+Remove unused dependencies only after confirming they are not required.
+
+Generate and retain a compatible package lock file.
+
+Avoid unnecessary packages.
+
+Prefer the existing React, TypeScript, Tailwind CSS, and Motion infrastructure.
+
+Introduce Three.js, React Three Fiber, Drei, GSAP, or additional visualization libraries only where justified.
+
+Document all significant dependency changes.
+
+---
+
+# PART L — ORIGINAL CREATIVE DETAILS
+
+## 48. Engineering easter eggs
+
+Introduce subtle, optional technical Easter eggs.
+
+Examples:
+
+- A hidden system diagnostic command in the terminal
+- An illustrative firmware build-information screen
+- A conceptual register viewer
+- A hidden binary decoding challenge
+- A small embedded systems quiz
+- An optional PCB trace inspection mode
+
+These features should reward exploration without interfering with normal navigation.
+
+Do not introduce unnecessary security risks.
+
+---
+
+## 49. Engineering challenge mode
+
+Optionally add a small section called **Debug This System**.
+
+Present educational embedded systems scenarios such as:
+
+- Incorrect SPI mode
+- I2C NACK
+- Invalid UART baud rate
+- Watchdog timeout
+- Sensor initialization failure
+- Incorrect PWM configuration
+
+Allow visitors to select a proposed diagnosis and observe a technically accurate explanation.
+
+Clearly label the scenarios as educational examples.
+
+This feature should demonstrate engineering reasoning and troubleshooting rather than simply provide entertainment.
+
+---
+
+## 50. Premium footer
+
+Redesign the footer to feel like the conclusion of a product experience.
+
+Include:
+
+- Professional identity
+- Core navigation
+- Contact information
+- GitHub
+- LinkedIn
+- Résumé
+- Website theme
+- Optional system status
+
+Example closing message:
+
+**Built with engineering precision. Designed for the physical world.**
+
+If version numbers or build metadata are displayed, generate them from actual project configuration.
+
+Do not display invented uptime values or fake operational metrics.
+
+---
+
+# PART M — TESTING AND VERIFICATION
+
+## 51. Preserve existing tests
+
+The previous version contained 11 passing pure-logic tests.
+
+Retain these tests and ensure existing behavior does not regress.
+
+Add tests covering:
+
+- SPI waveform generation
+- RTOS scheduling
+- State machine transitions
+- PID simulation
+- Fault-injection state transitions
+- ToF frame processing
+- Terminal command handling
+- Instrument navigation
+- Data validation
+- Theme preferences
+- Viewing mode preferences
+
+Use pure functions for engineering calculations wherever practical.
+
+Separate mathematical and engineering simulation logic from rendering components.
+
+---
+
+## 52. Browser and responsive testing
+
+Use Google AI Studio's available preview and testing tools to inspect the actual rendered application.
+
+Test representative desktop and mobile viewports:
+
+- 320 px
+- 375 px
+- 390 px
+- 768 px
+- 1024 px
+- 1440 px
+- 1920 px
+
+Check:
+
+- Navigation
+- Hero rendering
+- Scroll animations
+- Three-dimensional controls
+- Engineering Lab instruments
+- Project transitions
+- Terminal
+- Command palette
+- Project pages
+- Contact form
+- Résumé download
+- Theme switching
+- Viewing mode switching
+
+Fix visual defects, clipping, overlapping elements, broken interactions, and horizontal overflow.
+
+Do not consider successful compilation sufficient evidence of a functional website.
+
+---
+
+## 53. Accessibility testing
+
+Verify:
+
+- Keyboard navigation
+- Dialog accessibility
+- Focus management
+- Tab navigation
+- Text contrast
+- Reduced-motion behavior
+- Screen-reader labels
+- Semantic headings
+- Accessible form errors
+- Non-color-based status indicators
+
+Target WCAG 2.2 AA.
+
+Do not claim formal compliance unless the necessary evaluation has been performed.
+
+---
+
+## 54. Technical accuracy
+
+Engineering demonstrations must remain technically correct.
+
+Do not invent:
+
+- Hardware measurements
+- Performance statistics
+- Project outcomes
+- Firmware behavior
+- Research results
+- Hardware specifications
+- Publications
+- Achievements
+- Professional experience
+
+Clearly distinguish:
+
+- Real recorded data
+- Verified project results
+- Idealized simulations
+- Illustrative hardware models
+- Synthetic data
+- Features awaiting real assets
+
+---
+
+# PART N — IMPLEMENTATION PRIORITIES
+
+## 55. Priority P0 — Essential visual transformation
+
+Implement first:
+
+1. Interactive hardware hero
+2. Scroll-driven PCB assembly
+3. Animated electrical signal paths
+4. Assembled and exploded views
+5. Premium typography and visual hierarchy
+6. Mobile hero redesign
+7. Varied editorial project layouts
+8. Improved shared-element transitions
+9. Refined motion system
+10. Asset optimization
+
+These features have the highest priority.
+
+Do not spend the entire implementation effort adding minor features while leaving the hero visually unchanged.
+
+---
+
+## 56. Priority P1 — Engineering differentiation
+
+Implement next:
+
+1. Correct SPI timing visualization
+2. Fault-injection laboratory
+3. RTOS scheduling visualizer
+4. Finite state machine simulator
+5. PID controller simulator
+6. ToF depth visualization
+7. Improved LiDAR viewer
+8. Instrument-specific command palette navigation
+9. Accessible Engineering Lab controls
+10. Correct modal focus management
+
+Prioritize functional and technically accurate interactions.
+
+---
+
+## 57. Priority P2 — Professional polish
+
+Implement afterward:
+
+1. Dedicated project routes
+2. Improved Hardware Workbench
+3. Engineering Journal infrastructure
+4. Blueprint theme
+5. Guided tour
+6. Contact improvements
+7. Project-specific metadata
+8. SEO improvements
+9. Dependency cleanup
+10. Additional performance optimization
+
+Optional features must not destabilize the completed core application.
+
+---
+
+# PART O — GOOGLE AI STUDIO EXECUTION INSTRUCTIONS
+
+## 58. Development workflow
+
+Work directly on the existing project inside Google AI Studio.
+
+Use the available file-editing, preview, code execution, and testing capabilities.
+
+For each implementation milestone:
+
+1. Inspect the relevant existing files.
+2. Identify the smallest coherent set of changes.
+3. Implement the feature.
+4. Run available compilation and type checks.
+5. Test the affected functionality.
+6. Inspect the rendered preview.
+7. Fix any errors introduced.
+8. Preserve the working application before continuing.
+
+Do not replace working components unnecessarily.
+
+Do not generate an entirely new website in a separate structure.
+
+If a library or dependency cannot be installed or does not function in the preview environment, use a compatible implementation rather than leaving the application broken.
+
+If advanced WebGL functionality is blocked, implement the highest-quality functional SVG or CSS alternative and clearly report the limitation.
+
+If genuine project assets are unavailable, build extensible components with clearly identified illustrative content.
+
+Do not generate fake screenshots, fake test results, or fake verification reports.
+
+---
+
+## 59. Definition of done
+
+A feature is complete only when:
+
+- It exists in the actual application.
+- It performs its advertised function.
+- Its controls respond correctly.
+- It integrates with existing navigation.
+- It works at supported screen sizes.
+- It respects accessibility requirements.
+- It does not introduce known critical runtime errors.
+- Existing essential functionality remains intact.
+- Applicable tests pass.
+- Its limitations are documented.
+
+Do not label partially implemented features as complete.
+
+Do not leave unfinished buttons, empty interfaces, or decorative controls that imply nonexistent functionality.
+
+---
+
+## 60. Final deliverables
+
+After implementation, provide:
+
+- Summary of actual changes
+- Implemented feature checklist
+- Modified files
+- Newly created files
+- New dependencies and justification
+- Existing functionality preserved
+- Tests executed
+- Actual test results
+- Build verification
+- Responsive verification
+- Performance measurements, if available
+- Accessibility findings
+- Desktop and mobile preview screenshots, if available
+- Known limitations
+- Missing assets
+- Features requiring further work
+
+Clearly distinguish completed, partial, and unimplemented features.
+
+Do not claim that something was verified unless the verification actually occurred.
+
+---
+
+## FINAL CREATIVE REQUIREMENT
+
+The completed website must not feel like an ordinary developer portfolio decorated with animations.
+
+It must feel like an original, professionally engineered, interactive digital hardware laboratory.
+
+The visitor should be able to explore embedded hardware, inspect communication signals, experiment with firmware behavior, introduce system faults, visualize sensors, and understand my actual engineering experience.
+
+The most important transformation is to replace the current static visual presentation with a cinematic and genuinely interactive hardware experience.
+
+Prioritize:
+
+**Visual originality. Engineering authenticity. Technical accuracy. Functional interactions. Cinematic motion. Performance. Accessibility.**
+
+Begin implementation now, starting with Priority P0. Preserve the current working website and proceed through the remaining priorities only after verifying each milestone.

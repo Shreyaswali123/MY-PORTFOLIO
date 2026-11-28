@@ -1,0 +1,192 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Sora", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-bg-primary: var(--lab-bg-primary);
+  --color-bg-secondary: var(--lab-bg-secondary);
+  --color-surface-card: var(--lab-surface-card);
+  --color-surface-inset: var(--lab-surface-inset);
+  --color-accent-primary: var(--lab-accent-primary);
+  --color-accent-secondary: var(--lab-accent-secondary);
+  --color-status-ok: var(--lab-status-ok);
+  --color-status-dev: var(--lab-status-dev);
+  --color-status-err: var(--lab-status-err);
+  --color-text-primary: var(--lab-text-primary);
+  --color-text-secondary: var(--lab-text-secondary);
+  --color-border-subtle: var(--lab-border-subtle);
+}
+
+/* Default Dark Engineering Lab Theme */
+:root {
+  --lab-bg-primary: #0B0F14;
+  --lab-bg-secondary: #10161D;
+  --lab-surface-card: #151E28;
+  --lab-surface-inset: #0D131B;
+  --lab-accent-primary: #00D1FF;
+  --lab-accent-secondary: #627BFF;
+  --lab-status-ok: #34D399;
+  --lab-status-dev: #F59E0B;
+  --lab-status-err: #EF4444;
+  --lab-text-primary: #F1F5F9;
+  --lab-text-secondary: #94A3B8;
+  --lab-border-subtle: #263544;
+  --lab-grid-line: rgba(38, 53, 68, 0.36);
+  --lab-spotlight: rgba(0, 209, 255, 0.085);
+}
+
+/* Optional Light Engineering Blueprint Drafting Theme */
+html.blueprint-theme {
+  --lab-bg-primary: #F4F7FB;
+  --lab-bg-secondary: #EAF0F7;
+  --lab-surface-card: #FFFFFF;
+  --lab-surface-inset: #EFF4FA;
+  --lab-accent-primary: #0284C7;
+  --lab-accent-secondary: #2563EB;
+  --lab-status-ok: #047857;
+  --lab-status-dev: #B45309;
+  --lab-status-err: #DC2626;
+  --lab-text-primary: #0F172A;
+  --lab-text-secondary: #475569;
+  --lab-border-subtle: #CBD5E1;
+  --lab-grid-line: rgba(14, 116, 144, 0.11);
+  --lab-spotlight: rgba(2, 132, 199, 0.09);
+}
+
+@layer base {
+  html {
+    background-color: var(--lab-bg-primary);
+    color: var(--lab-text-primary);
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: var(--lab-bg-primary);
+    color: var(--lab-text-primary);
+    letter-spacing: 0.01em;
+    overflow-x: clip;
+    transition: background-color 180ms ease, color 180ms ease;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--lab-accent-primary);
+    outline-offset: 2px;
+  }
+}
+
+/* Subtle engineering blueprint & PCB trace grid */
+.bg-engineering-grid {
+  background-image:
+    linear-gradient(to right, var(--lab-grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--lab-grid-line) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Light Blueprint theme semantic adaptation for sections with dark palette classes
+   while keeping oscilloscope/terminal/3D canvas bays crisp and legible */
+html.blueprint-theme section:not([data-instrument-dark="true"]),
+html.blueprint-theme header,
+html.blueprint-theme footer {
+  color: var(--lab-text-primary);
+}
+
+html.blueprint-theme .blueprint-surface {
+  background-color: var(--lab-bg-primary);
+  color: var(--lab-text-primary);
+}
+
+html.blueprint-theme .blueprint-section-alt {
+  background-color: var(--lab-bg-secondary);
+}
+
+html.blueprint-theme .blueprint-card {
+  background-color: var(--lab-surface-card);
+  border-color: var(--lab-border-subtle);
+}
+
+/* Styled range inputs for Engineering Lab instruments */
+input[type="range"].lab-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  border-radius: 2px;
+  background: var(--lab-border-subtle);
+  outline: none;
+}
+
+input[type="range"].lab-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 9999px;
+  background: var(--lab-accent-primary);
+  border: 2px solid var(--lab-bg-primary);
+  cursor: pointer;
+}
+
+input[type="range"].lab-slider::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 9999px;
+  background: var(--lab-accent-primary);
+  border: 2px solid var(--lab-bg-primary);
+  cursor: pointer;
+}
+
+/* Compositor-only schematic animations */
+@keyframes signalPulse {
+  0%, 100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes radarSweep {
+  0% {
+    transform: rotate(-22deg);
+    opacity: 0.35;
+  }
+  50% {
+    transform: rotate(22deg);
+    opacity: 0.65;
+  }
+  100% {
+    transform: rotate(-22deg);
+    opacity: 0.35;
+  }
+}
+
+.animate-signal-flow {
+  stroke-dasharray: 6 6;
+  animation: signalPulse 3s ease-in-out infinite;
+}
+
+.animate-radar-sweep {
+  transform-origin: 48px 110px;
+  animation: radarSweep 5s ease-in-out infinite;
+}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-signal-flow,
+  .animate-radar-sweep {
+    animation: none;
+  }
+}
